@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",
+    "@next/third-parties": "^16.4.6",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.110.7",
     "lucide-react": "^0.563.0",

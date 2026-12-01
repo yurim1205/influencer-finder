@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { AuthInitializer } from "@/components/AuthInitializer";
 import { Toaster } from "react-hot-toast";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const SITE_URL= 'https://influencer-finder-eight.vercel.app';
 
@@ -48,6 +49,9 @@ export default function RootLayout({
         <Toaster position="top-center" />
         {children}
       </body>
+      {process.env.GA_ID && (
+        <GoogleAnalytics gaId={process.env.GA_ID} />
+      )}
     </html>
   );
 }
